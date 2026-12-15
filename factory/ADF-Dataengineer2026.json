@@ -1,0 +1,16 @@
+{
+	"name": "ADF-Dataengineer2026",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "34192146-ab5f-4244-a32b-c1b6a4a0b8fc",
+		"tenantId": "df35fb1d-a2ac-402d-91dc-f3e198d86868"
+	}
+}

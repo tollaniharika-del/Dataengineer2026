@@ -1,0 +1,25 @@
+{
+	"name": "AzureSqlDatabase1",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"parameters": {
+			"pl_server_name": {
+				"type": "string"
+			},
+			"pl_db_name": {
+				"type": "string"
+			}
+		},
+		"annotations": [],
+		"type": "AzureSqlDatabase",
+		"typeProperties": {
+			"server": "@{linkedService().pl_server_name}",
+			"database": "@{linkedService().pl_db_name}",
+			"encrypt": "mandatory",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "niharika",
+			"encryptedCredential": "ew0KICAiVmVyc2lvbiI6ICIyMDE3LTExLTMwIiwNCiAgIlByb3RlY3Rpb25Nb2RlIjogIktleSIsDQogICJTZWNyZXRDb250ZW50VHlwZSI6ICJQbGFpbnRleHQiLA0KICAiQ3JlZGVudGlhbElkIjogIkRBVEFGQUNUT1JZQEUwNEE1MjdDLUU1MjktNDc0Ni04NzkxLUY3MTYzNUIzQzAzNl8zYzQ5MzU5Zi03MWViLTRlYzgtYjRiZi1jMTVjOTI1NDNhODAiDQp9"
+		}
+	}
+}
